@@ -86,4 +86,4 @@ async def bgwhen(ctx):
     await ctx.send(embed=await generate_embed(ctx.guild), view=AvailabilityButtons())
 
 # --- RUN BOT ---
-bot.run("MTQ0ODAxOTE5ODI2MDI4NTQ4Mw.GPKiOq.qaDSW-SMCIN4T5JS8GG4sGF3nwjKGUxSvtG67k")
+bot.run("MY-BOT-TOKEN")
